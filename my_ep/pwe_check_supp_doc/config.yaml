@@ -1,0 +1,39 @@
+# shemas
+TGT_SCHEMA : 'stargatepond'
+ISAM_SCHEMA : 'isam'
+ISAM_STREAMING_SCHEMA : 'isam_streaming'
+EP_ANALYTICS_SCHEMA : 'ep_analytics'
+EP_CANADA_SCHEMA : 'ep_canada'
+
+
+# Batch size for batch upsert
+INTERNAL_BATCH : 1000
+
+# table name
+TGT_TABLE : 'pwe_check_supp_doc'
+
+# primary key column
+PK : 'pwe_check_id,document_id'
+
+
+# lookup/ joining tables
+EP_ANALYTICS_VOUCHER_TAB : 'voucher'
+EP_ANALYTICS_CLIENT_TAB : 'client'
+EP_ANALYTICS_EMPLOYEE_TAB : 'employee'
+EP_ANALYTICS_EMPLOYMENT_TAB : 'employment'
+EP_ANALYTICS_DIRECT_DEPOSIT_TAB : 'ep_direct_deposit'
+EP_ANALYTICS_PAYDETAIL_TAB : 'pay_detail'
+EP_ANALYTICS_INVOICE_TAB : 'invoice'
+
+ISAM_PRTFID_TAB : 'prtfid'
+ISAM_PRTD01_TAB : 'prtd01'
+ISAM_PRTOC2_TAB : 'prtoc2'
+ISAM_PRTCUJ_TAB : 'prtcuj'
+ISAM_PRHBNK_TAB : 'prhbnk'
+ISAM_STREAMING_PRWIN1_TAB : 'prwin1'
+ISAM_STREAMING_PRWJBC_TAB : 'prwjbc'
+
+EP_CANADA_VOUCHER_TAB : 'voucher'
+EP_CANADA_CLIENT_TAB : 'client'
+MASTER_REGION_COUNTRY_DESCRIPTIONS_TAB: 'master_region_country_descriptions'
+PWE_CHECK_SUMMARY_TAB : 'pwe_check_summary'

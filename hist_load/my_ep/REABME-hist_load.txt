@@ -1,0 +1,48 @@
+Load Data from Datalake - PAYDATAPOND
+     This project is to load missing data from Datalake source to PAYDATAPOND stargatepond schema.
+
+Pre-requisite
+Before you begin, ensure you have met the following requirements: -You have installed the latest version of Python -You have a Linux machine. This is tested in Linux. -The environment you going to run the python project should have access to Postgresql to perform the streaming(to enable batch load).
+
+Follow the below steps to setup and execute the code
+
+Checkout the code from this repository.
+
+Open config_util.yaml and update the specific data details of optional conditions to be applied.
+
+- Provide the missing to load data in optionalconditions fileds in config_util
+ex:If you don't required to add below one or more conditions, keep it as empty '', without any space
+tax_year : [] #provide specific 'tax_year', eg: '2025'
+client_no : [] #default [], means will not check for any specific 'client_no', eg: ['0000','0808098']
+check_no : [] #default [], means will not check for any specific 'invoice_no', eg: ['inv00001','inv0002']
+employee_id : ['0000','0808098'] #default [], means will not check for any specific 'client_no', eg: ['0000','0808098']
+invoice_no : []
+voucher_id : []
+
+# change_ts of datalake which you want to hist_load
+from_date : 'YYYY-MM-DD'  #'2025-08-14'
+to_date : 'YYYY-MM-DD'   #'2025-08-15'
+
+Create virtual ENV and execute the code in VDI machine/EC2 instance
+
+cd /home/ec2-user/data_streaming/my_ep/datalake/batch_process/src/hist_load
+
+python3 -m venv venv_hist_batch
+
+source venv_hist_batch/bin/activate
+
+pip install --upgrade pip
+
+pip install -r requirements.txt
+
+pip install psycopg2-binary
+
+TO TEST THE SETUP IS RIGHT. RUN THE BELOW SHELL SCRIPT
+
+> cd /home/ec2-user/data_streaming/my_ep/datalake/batch_process/shell_scripts
+
+	>> runbatch_hist_load.sh
+
+
+
+

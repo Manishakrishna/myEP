@@ -1,0 +1,30 @@
+# shemas
+TGT_SCHEMA : 'stargatepond'
+ISAM_SCHEMA : 'isam'
+ISAM_STREAMING_SCHEMA : 'isam_streaming'
+EP_ANALYTICS_SCHEMA : 'ep_analytics'
+EP_CANADA_SCHEMA : 'ep_canada'
+STG_SCHEMA : 'stg_ep_analytics_stream'
+
+
+# Batch size for batch upsert
+INTERNAL_BATCH : 1000
+
+# table name
+TGT_TABLE : 'pwe_pay_detail'
+
+# primary key column 
+PK : 'PWE_CHECK_ID'
+
+
+# lookup/ joining tables
+EP_ANALYTICS_PAYDETAIL_TAB : 'pay_detail'
+EP_ANALYTICS_VOUCHER_TAB : 'voucher'
+EP_ANALYTICS_MASTER_OCCCODE_MAPPING_TAB: 'master_occcode_mapping'
+EP_ANALYTICS_CLIENT_TAB: 'client'
+EP_CANADA_VOUCHER_TAB : 'voucher'
+EP_CANADA_VCH_PAY_DETAIL_TAB : 'vch_pay_detail'
+EP_CANADA_PAY_TYPE_TAB : 'pay_type'
+EP_CANADA_CLIENT_TAB : 'client'
+EP_CANADA_PAY_CODE_TAB : 'pay_code'
+CURRENCY_DESCRIPTION_TAB : 'currency_description'

@@ -1,0 +1,28 @@
+# shemas
+TGT_SCHEMA : 'stargatepond'
+EP_ANALYTICS_SCHEMA : 'ep_analytics'
+STG_SCHEMA : 'stg_ep_analytics_stream'
+EP_TAX_SCHEMA : 'eptax'
+EP_CANADA_SCHEMA : 'ep_canada'
+
+
+# Batch size for batch upsert
+INTERNAL_BATCH : 1000
+
+# table name
+TGT_TABLE : 'pwe_tax_breakdown'
+
+# primary key column 
+PK : 'pwe_check_id,burden'
+
+
+# lookup/ joining tables
+EP_ANALYTICS_VOUCHER_TAB : 'voucher'
+EPTAX_TAX_REGION_TAB : 'tax_region'
+MASTER_SUBJ_TYPE : 'master_subj_type'
+MASTER_TAX_SUBJ : 'master_tax_subject'
+EP_CANADA_VOUCHER_TAB : 'VOUCHER'
+EP_CANADA_VCH_TAX_TAB : 'vch_tax'
+EP_ANALYTICS_FRINGE_BENEFIT_EE : 'fringe_benefit_ee'
+EP_ANALYTICS_FRINGE_BENEFIT_ER : 'fringe_benefit_er'
+CURRENCY_DESCRIPTION_TAB : 'currency_description'

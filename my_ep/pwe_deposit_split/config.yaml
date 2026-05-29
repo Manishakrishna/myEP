@@ -1,0 +1,27 @@
+# shemas
+TGT_SCHEMA : 'stargatepond'
+EP_ANALYTICS_SCHEMA : 'ep_analytics'
+STG_SCHEMA : 'stg_ep_analytics_stream'
+EP_CANADA_SCHEMA : 'ep_canada'
+
+
+# Batch size for batch upsert
+INTERNAL_BATCH : 1000
+
+# table name
+TGT_TABLE : 'pwe_deposit_split'
+
+# primary key column 
+PK : 'pwe_check_id, pwe_deposit_bank, pwe_deposit_account'
+
+
+# lookup/ joining tables
+EP_ANALYTICS_DEDUCTION_TAB : 'deduction'
+EP_ANALYTICS_VOUCHER_TAB : 'voucher'
+EP_ANALYTICS_EP_DIRECT_DEPOSIT_TAB : 'ep_direct_deposit'
+EP_ANALYTICS_PAY_DETAIL_TAB : 'pay_detail'
+EP_CANADA_VOUCHER_TAB : 'voucher'
+EP_CANADA_VCH_DED_TAB : 'vch_ded'
+EP_CANADA_DEDUCTION_TAB : 'deduction'
+CURRENCY_DESCRIPTION_TAB : 'currency_description'
+

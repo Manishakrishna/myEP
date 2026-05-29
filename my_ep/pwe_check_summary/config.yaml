@@ -1,0 +1,58 @@
+# shemas
+TGT_SCHEMA : 'stargatepond'
+ISAM_SCHEMA : 'isam'
+ISAM_STREAMING_SCHEMA : 'isam_streaming'
+EP_ANALYTICS_SCHEMA : 'ep_analytics'
+STG_SCHEMA : 'stg_ep_analytics_stream'
+EP_TAX_SCHEMA : 'eptax'
+EP_CANADA_SCHEMA : 'ep_canada'
+
+
+# Batch size for batch upsert
+INTERNAL_BATCH : 1000
+
+# table name
+TGT_TABLE : 'pwe_check_summary'
+
+# primary key column
+PK : 'pwe_check_id'
+
+
+# lookup/ joining tables
+EPUS_VOUCHER_TAB : 'voucher'
+EPUS_CLIENT_TAB : 'client'
+EPUS_EMPLOYMENT_TAB : 'employment'
+EPUS_EMPLOYEE_TAB : 'employee'
+EPUS_DIRECT_DEPOSIT_TAB : 'ep_direct_deposit'
+EPUS_DEDUCTION_TAB : 'deduction'
+EPUS_FRINGEE_EE_TAB : 'fringe_benefit_ee'
+EPUS_PAYDETAIL_TAB : 'pay_detail'
+EPUS_MASTER_COUNTRY_STATE_CODES : 'master_country_state_codes'
+CURRENCY_DESCRIPTION_TAB : 'currency_description'
+
+
+# isam_schema look uptables
+ISAM_PRTNAM_TAB : 'prtnam'
+ISAM_PRTD01_TAB : 'prtd01'
+ISAM_PRHBNK_TAB : 'prhbnk'
+ISAM_PRTFID_TAB : 'prtfid'
+
+# ep_canada
+EPCN_VOUCHER_TAB : 'voucher'
+EPCN_FID_TAB : 'fid'
+EPCN_VCH_DED_TAB : 'vch_ded'
+EPCN_EMPLOYEE_TAB : 'employee'
+EPCN_EMP_ADDR_TAB : 'emp_address'
+EPCN_CLIENT_TAB : 'client'
+EPCN_VCH_TAX_TAB : 'vch_tax'
+EPCN_VCH_BEN_SUMM_TAB : 'vch_benefit_summary'
+EPCN_VCH_PAYDETAIL_TAB : 'vch_pay_detail'
+EP_CN_INVOICE_TAB : 'invoice'
+EPA_MASTER_REGION_TAB : 'master_region_code'
+
+
+# foreign key update lookup tables
+PP_PWE_EMPLOYMENT_DETAIL_TAB : 'pwe_employment_detail'
+PP_PWE_DMOGRAPHIC_TAB: 'pwe_demographic'
+PP_PWE_EMPLOYER_TAB: 'pwe_employer'
+PP_PAYROLL_CLIENT_TAB: 'payroll_client'

@@ -1,0 +1,23 @@
+# shemas
+TGT_SCHEMA : 'stargatepond'
+EP_ANALYTICS_SCHEMA : 'ep_analytics'
+EP_TAX_SCHEMA : 'eptax'
+EP_CANADA_SCHEMA : 'ep_canada'
+
+
+# Batch size for batch upsert
+INTERNAL_BATCH : 1000
+
+# table name
+TGT_TABLE : 'pwe_employment_detail'
+
+# primary key column 
+PK : 'client_id, payroll_employee_id, parent_company_id, fid_id, affiliation_code, union_local_id, primary_src_system'
+
+
+# lookup/ joining tables
+EP_ANALYTICS_EMPLOYER_TAB : 'employer'
+EP_ANALYTICS_CLIENT_TAB : 'client'
+EP_ANALYTICS_EMPLOYMENT_TAB : 'employment'
+EP_ANALYTICS_EMPLOYEE_TAB : 'employee'
+PP_PWE_DEMOGRAPHIC_TAB : 'pwe_demographic'

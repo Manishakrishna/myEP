@@ -1,0 +1,21 @@
+# shemas
+TGT_SCHEMA : 'stargatepond'
+EP_ANALYTICS_SCHEMA : 'ep_analytics'
+EP_TAX_SCHEMA : 'eptax'
+EP_CANADA_SCHEMA : 'ep_canada'
+
+
+# Batch size for batch upsert
+INTERNAL_BATCH : 1000
+
+# table name
+TGT_TABLE : 'payroll_client'
+
+# primary key column 
+PK : 'payroll_client_id,primary_src_system'
+
+
+# lookup/ joining tables
+EP_ANALYTICS_CLIENT_TAB : 'client'
+MASTER_REGION_COUNTRY_DESCRIPTIONS_TAB: 'master_region_country_descriptions'
+EP_CANADA_CLIENT_TAB : 'client'

@@ -1,0 +1,24 @@
+# shemas
+TGT_SCHEMA : 'stargatepond'
+EP_ANALYTICS_SCHEMA : 'ep_analytics'
+EP_CANADA_SCHEMA : 'ep_canada'
+ISAM_SCHEMA : 'isam'
+
+
+# Batch size for batch upsert
+INTERNAL_BATCH : 1000
+
+# table name
+TGT_TABLE : 'pwe_demographic'
+
+# primary key column 
+PK : 'prt_co_id, pwe_employee_id, primary_src_system'
+
+
+# lookup/ joining tables
+EP_ANALYTICS_EMPLOYEE_TAB : 'employee'
+ISAM_PRM_TAB : 'prm'
+EP_CANADA_EMPLOYEE_TAB : 'employee'
+EP_ANALYTICS_MASTER_REGION_COUNTRY_DESC_TAB: 'master_region_country_descriptions'
+EP_CANADA_EMP_ADDRESS_TAB: 'emp_address'
+EP_CANADA_EE_CORP_TAB: 'ee_corp'

@@ -1,0 +1,34 @@
+# shemas
+TGT_SCHEMA : 'stargatepond'
+ISAM_SCHEMA : 'isam'
+ISAM_STREAMING_SCHEMA : 'isam_streaming'
+EP_ANALYTICS_SCHEMA : 'ep_analytics'
+STG_SCHEMA : 'stg_ep_analytics_stream'
+EP_TAX_SCHEMA : 'eptax'
+
+
+# Batch size for batch upsert
+INTERNAL_BATCH : 1000
+
+# table name
+TGT_TABLE : 'check_w4'
+
+# primary key column 
+PK : 'pwe_check_id'
+
+
+# lookup/ joining tables
+EP_ANALYTICS_VOUCHER_TAB : 'voucher'
+EPTAX_TAX_REGION_TAB : 'tax_region'
+EP_ANALYTICS_W4_WITHHOLDING_TAB : 'w4_withholding'
+EP_ANALYTICS_EMPLOYEE_TAB : 'employee'
+STG_W4_ALT_COL_LABEL_TAB: 'w4_Alt_Col_Label'
+STG_W4_ALT_COL_LABEL_LIST_TAB : 'w4_Alt_Col_Label_List'
+STG_W4_COL_USAGE_TAB : 'w4_col_usage'
+EPTAX_FID_TAX_AUTHORITY_TAB: 'fid_tax_authority'
+EP_ANALYTICS_EMPLOYER_TAB: 'employer'
+EP_ANALYTICS_EMPLOYMENT_TAB: 'employment'
+MASTER_COUNTRY_STATE_CODES_TAB: 'master_country_state_codes'
+MARITAL_STAT_TYPE_TAB: 'marital_stat_type'
+ISAM_PRTNAM_TAB : 'prtnam'
+ISAM_STREAMING_PRWVCS_TAB : 'prwvcs'

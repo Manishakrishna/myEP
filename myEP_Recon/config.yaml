@@ -1,0 +1,37 @@
+TGT_SCHEMA : 'stargatepond'
+TGT_TABLE : 'myep_recon'
+
+# paydatapond tables
+PWE_DEMOGRAPHIC_TAB: 'pwe_demographic'
+PAYROLL_DOCUMENT_TAB: 'payroll_document'
+PWE_CHECK_SUMMARY_TAB : 'pwe_check_summary'
+PWE_CHECK_IMAGE_TAB : 'pwe_check_image'
+PWE_CHECK_SUPP_DOC_TAB : 'pwe_check_supp_doc'
+PWE_BENEFIT_TAB : 'pwe_benefit'
+PWE_DEDUCTION_TAB : 'pwe_deduction'
+PWE_PAYDETAIL_TAB : 'pwe_pay_detail'
+PWE_TAX_BREAKDOWN_TAB: 'pwe_tax_breakdown'
+PWE_DEPOSIT_SPLIT_TAB : 'pwe_deposit_split'
+CHECK_W4_TAB: 'check_w4'
+SMARTHUB_TAB: 'smarthub'
+
+# ep_canada
+EP_CANADA_SCHEMA : 'ep_canada'
+EPCN_VOUCHER_TAB : 'voucher'
+
+# primary key column
+PK : 'process_date,table_name'
+
+
+# ep_analytics tables
+EP_ANALYTICS_SCHEMA : 'ep_analytics'
+EPUS_VOUCHER_TAB : 'voucher'
+EPUS_FRINGE_BEN_EE_TAB : 'fringe_benefit_ee'
+EPUS_FRINGE_BEN_ER_TAB : 'fringe_benefit_er'
+EPUS_DEDUCTION_TAB : 'deduction'
+EPUS_PAYDETAIL_TAB : 'pay_detail'
+EPUS_W4_WITHHOLDING_TAB: 'w4_withholding'
+
+
+# Recon Schema
+RECON_SCHEMA : 'recon'

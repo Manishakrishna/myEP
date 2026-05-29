@@ -1,0 +1,34 @@
+# shemas
+TGT_SCHEMA : 'stargatepond'
+ISAM_SCHEMA : 'isam'
+ISAM_STREAMING_SCHEMA : 'isam_streaming'
+EP_ANALYTICS_SCHEMA : 'ep_analytics'
+EP_TAX_SCHEMA : 'eptax'
+EP_CANADA_SCHEMA : 'ep_canada'
+STG_SCHEMA : 'stg_ep_analytics_stream'
+
+
+# Batch size for batch upsert
+INTERNAL_BATCH : 1000
+
+# table name
+TGT_TABLE : 'pwe_benefit'
+
+# primary key column 
+PK : 'burden,pwe_check_id'
+
+
+# lookup/ joining tables
+EP_ANALYTICS_VOUCHER_TAB : 'voucher'
+ISAM_PRTPEN_TAB : 'prtpen'
+EP_ANALYTICS_BENEFITS_TAB : 'benefits'
+MASTER_SUBJ_TYPE : 'master_subj_type'
+EP_ANALYTICS_FRINGE_BEN_EE_TAB : 'fringe_benefit_ee'
+EP_ANALYTICS_FRINGE_BEN_ER_TAB : 'fringe_benefit_er'
+EPTAX_TAX_REGION_TAB : 'tax_region'
+EP_CANADA_VOUCHER_TAB : 'VOUCHER'
+EP_CANADA_VCH_BENEFIT_SUMMARY_TAB : 'vch_benefit_summary'
+PP_PWE_CHECK_SUMMARY_TAB : 'pwe_check_summary'
+CURRENCY_DESCRIPTION_TAB : 'currency_description'
+
+

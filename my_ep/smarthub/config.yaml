@@ -1,0 +1,18 @@
+# shemas
+TGT_SCHEMA : 'stargatepond'
+
+# Batch size for batch upsert
+INTERNAL_BATCH : 1000
+
+# table name
+TGT_TABLE : 'smarthub'
+
+# primary key column 
+PK : 'pwe_check_id'
+
+
+# lookup/ joining tables
+PWE_CHECK_SUMMARY: 'pwe_check_summary'
+PWE_DEMOGRAPHIC: 'pwe_demographic'
+PWE_CHECK_SUPP_DOC: 'pwe_check_supp_doc'
+PAYROLL_DOCUMENT: 'payroll_document'

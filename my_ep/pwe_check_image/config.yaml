@@ -1,0 +1,24 @@
+# shemas
+TGT_SCHEMA : 'stargatepond'
+ISAM_SCHEMA : 'isam'
+ISAM_STREAMING_SCHEMA : 'isam_streaming'
+EP_ANALYTICS_SCHEMA : 'ep_analytics'
+EP_CANADA_SCHEMA : 'ep_canada'
+
+
+# Batch size for batch upsert
+INTERNAL_BATCH : 1000
+
+# table name
+TGT_TABLE : 'pwe_check_image'
+
+# primary key column 
+PK : 'pwe_check_id' #, image_type, check_image_name'
+
+
+# lookup/ joining tables
+EP_ANALYTICS_VOUCHER_TAB : 'voucher'
+PP_PAYROLL_DOCUMENT_TAB : 'payroll_document'
+EP_CANADA_VOUCHER_DOCUMENT_TAB : 'voucher_document'
+EP_CANADA_VOUCHER_TAB : 'voucher'
+PAYPOND_TEMP_TABLE : 'pwe_check_image_temp'
